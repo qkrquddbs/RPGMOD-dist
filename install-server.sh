@@ -1,5 +1,5 @@
 #!/bin/bash
-# RPGMOD 서버 + 조종 사이트 설치 (우분투). 다시 실행하면 조종 사이트를 최신 버전으로 바꿉니다.
+# 약속의 RPG 서버 + 조종 사이트 설치 (우분투). 다시 실행하면 조종 사이트를 최신 버전으로 바꿉니다.
 set -euo pipefail
 JAR_URL=https://github.com/qkrquddbs/RPGMOD-dist/releases/download/latest/rpgmod-server-panel.jar
 DIR=/opt/rpgmod
@@ -19,7 +19,7 @@ mv "$DIR/panel.jar.new" "$DIR/panel.jar"
 
 cat > /etc/systemd/system/rpgmod.service <<UNIT
 [Unit]
-Description=RPGMOD Minecraft server panel
+Description=PROMISERPG Minecraft server panel
 After=network-online.target
 Wants=network-online.target
 
